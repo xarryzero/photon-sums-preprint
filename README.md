@@ -1,5 +1,7 @@
 # Which Photon Sums Retain a Spectral Decision under Unknown Brightness?
 
+[Zenodo · 10.5281/zenodo.25304881](https://doi.org/10.5281/zenodo.25304881) · [Kaizhe Zhang on ORCID](https://orcid.org/0009-0007-5676-122X) · [Mingkang Zhao on ORCID](https://orcid.org/0009-0003-4485-8092)
+
 Kaizhe Zhang ([ORCID](https://orcid.org/0009-0007-5676-122X)) and Mingkang Zhao ([ORCID](https://orcid.org/0009-0003-4485-8092))
 
 Original material © 2026 Kaizhe Zhang and Mingkang Zhao, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials, software, templates and data retain their original terms.
